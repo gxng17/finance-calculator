@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finance Calculator Pro</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <div class="calculator">
+
+        <div class="header">
+            <h1>Finance Calculator</h1>
+            <p>Calculate your loan payments instantly</p>
+        </div>
+
+        <div class="hero-payment">
+            <span>Estimated Monthly Payment</span>
+            <h2 id="monthlyPayment">$0.00</h2>
+        </div>
+
+        <div class="inputs">
+
+            <div class="input-box">
+                <label>Amount Financed</label>
+                <div class="currency-input">
+                    <span>$</span>
+                    <input
+                        type="number"
+                        id="amount"
+                        value="4377"
+                        placeholder="Enter amount"
+                    >
+                </div>
+            </div>
+
+            <div class="term-section">
+
+                <div class="input-box">
+                    <label>Years</label>
+                    <input
+                        type="number"
+                        id="years"
+                        value="0"
+                    >
+                </div>
+
+                <div class="input-box">
+                    <label>Months</label>
+                    <input
+                        type="number"
+                        id="months"
+                        value="60"
+                    >
+                </div>
+
+            </div>
+
+            <div class="input-box">
+                <label>Interest Rate</label>
+                <div class="currency-input">
+                    <input
+                        type="number"
+                        step="0.01"
+                        id="rate"
+                        value="17.5"
+                    >
+                    <span>%</span>
+                </div>
+            </div>
+
+            <button class="calculate-btn" onclick="calculate()">
+                Calculate Loan
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>Monthly Interest</h3>
+            <p id="monthlyInterest">$0.00</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Interest</h3>
+            <p id="totalInterest">$0.00</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Amount Paid</h3>
+            <p id="totalPaid">$0.00</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Loan Amount</h3>
+            <p id="loanAmount">$0.00</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
